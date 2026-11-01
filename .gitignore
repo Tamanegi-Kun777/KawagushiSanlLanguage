@@ -7,3 +7,5 @@ out.txt
 
 # コンパイラの出力(自動生成される.llファイル)
 *.ll
+*:Zone.Identifier
+*.ll

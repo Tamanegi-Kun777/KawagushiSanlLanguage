@@ -23,7 +23,7 @@ TOTAL_PASS=0
 TOTAL_FAIL=0
 
 # ---- スクリプト形式のテストを実行 ----
-for script in test_operators.sh test_multiarray.sh; do
+for script in test_operators.sh test_multiarray.sh test_longtypes.sh; do
   if [ -f "$script" ]; then
     echo "############################################"
     echo "#  $script"
